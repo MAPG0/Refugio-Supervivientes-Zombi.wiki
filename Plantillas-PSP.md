@@ -1,4 +1,4 @@
-# Proyecto Manager – Plantillas PSP
+# Proyecto Refugio Zombi – Plantillas PSP
 
 Documentos utilizados para llevar el registro de tiempos y la planeación del proyecto Refugio Zombi.
 
