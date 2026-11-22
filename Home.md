@@ -1,4 +1,4 @@
-En esta Wiki se encuentra la documentación del proyecto Manager y las actividades realizadas durante su desarrollo.
+En esta Wiki se encuentra la documentación del proyecto Refugio zombi y las actividades realizadas durante su desarrollo.
 
 1. [Sprint Review](Sprint-Review)
 2. [Plantillas PSP](Plantillas-PSP)
