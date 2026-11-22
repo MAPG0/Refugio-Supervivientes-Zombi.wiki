@@ -1,4 +1,4 @@
-# Proyecto Manager – Sprint Review
+# Proyecto Refugio zombi – Sprint Review
 
 Documentación y evidencias de la revisión del Sprint del proyecto Refugio zombi.
 
