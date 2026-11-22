@@ -6,4 +6,4 @@ Documentos utilizados para llevar el registro de tiempos y la planeación del pr
 
 1. [Registro de tiempos](https://docs.google.com/document/d/1ydFSMMpGZ33aG1o8WVnxM7-eOfo0P01U3TIN5n855lY/edit?tab=t.0)
 2. [Resumen del plan del proyecto](https://docs.google.com/document/d/1P5RZFfytP-wf-kEWEIRHWHee7lIeq-vZvr1RG3nbADU/edit?tab=t.0)
-3. [Diseño  del proyecto](https://docs.google.com/document/d/1ke_zx7aZupgzdjbII56FsOVo-0SxDnZgVHON51TACh0/edit?tab=t.0)
+3. [Diseño  del proyecto](https://docs.google.com/document/d/1IdIw17qTqGGQsbqVR6KCFIh1ulIggWm0R8rfebV4om0/edit?tab=t.0)
