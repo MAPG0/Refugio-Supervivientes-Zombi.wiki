@@ -1,4 +1,4 @@
-# Proyecto Refugio zombi – Sprint Review
+# Proyecto Refugio Zombi – Sprint Review
 
 Documentación y evidencias de la revisión del Sprint del proyecto Refugio zombi.
 
